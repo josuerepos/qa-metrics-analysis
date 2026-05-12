@@ -66,3 +66,10 @@ Potential future enhancements include:
 * KPI-focused reporting
 * Expanded business insights
 
+## Insights & Conclusions
+
+- Higher total bills generally resulted in higher tip amounts.
+- Weekend days showed higher average billing amounts.
+- Dinner periods presented greater variability in tip distribution.
+- Interactive visualizations improved trend exploration and data interpretation.
+
